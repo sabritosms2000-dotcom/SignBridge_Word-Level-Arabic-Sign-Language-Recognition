@@ -1,0 +1,7 @@
+signer,split,recordings,classes,min per class,max per class
+01,train,21088,502,16,84
+01,test,4024,502,1,16
+02,train,21300,502,39,60
+02,test,4016,502,5,11
+03,train,21081,502,17,52
+03,test,4006,502,3,10

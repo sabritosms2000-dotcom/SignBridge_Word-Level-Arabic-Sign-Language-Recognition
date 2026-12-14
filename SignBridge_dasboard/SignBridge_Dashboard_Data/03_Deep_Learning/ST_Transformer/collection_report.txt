@@ -1,0 +1,42 @@
+﻿SignBridge ST-Transformer collection report
+Date: 2026-12-12 14:08:38
+Source: C:\Users\standalone\Desktop\Aiproject2
+Destination: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer
+
+COPIED FOLDER: C:\Users\standalone\Desktop\Aiproject2\ensemble\v2_fold1 -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_1\seed42
+COPIED FOLDER: C:\Users\standalone\Desktop\Aiproject2\ensemble\v2_fold1_seed43 -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_1\seed43
+COPIED FOLDER: C:\Users\standalone\Desktop\Aiproject2\ensemble\v2_fold1seed44 -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_1\seed44
+COPIED FOLDER: C:\Users\standalone\Desktop\Aiproject2\ensemble\v2_fold2 -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_2\seed42
+COPIED FOLDER: C:\Users\standalone\Desktop\Aiproject2\ensemble\v2_fold2_seed43 -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_2\seed43
+COPIED FOLDER: C:\Users\standalone\Desktop\Aiproject2\ensemble\v2_fold2_seed44 -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_2\seed44
+COPIED FOLDER: C:\Users\standalone\Desktop\Aiproject2\ensemble\v2_fold3 -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_3\seed42
+COPIED FOLDER: C:\Users\standalone\Desktop\Aiproject2\ensemble\v2_fold3_seed43 -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_3\seed43
+COPIED FOLDER: C:\Users\standalone\Desktop\Aiproject2\ensemble\v2_fold3_seed44 -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_3\seed44
+COPIED FILE: C:\Users\standalone\Desktop\Aiproject2\final_fold\ensemble_results.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Ensemble_Results
+COPIED FILE: C:\Users\standalone\Desktop\Aiproject2\FULL-BACKUP\Word-level-Arabic-Sign-language\results\LOSO_final_summary.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Ensemble_Results
+COPIED FILE: C:\Users\standalone\Desktop\Aiproject2\FULL-BACKUP\Word-level-Arabic-Sign-language\results\LOSO_all_folds_results.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Ensemble_Results
+COPIED FILE: C:\Users\standalone\Desktop\Aiproject2\final_fold\report_top_confusions.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Error_Analysis
+COPIED FILE: C:\Users\standalone\Desktop\Aiproject2\final_fold\report_worst_classes.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Error_Analysis
+COPIED FILE: C:\Users\standalone\Desktop\Aiproject2\FULL-BACKUP\Word-level-Arabic-Sign-language\results\LOSO_fold1\confusion_matrix.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Error_Analysis
+COPIED FILE: C:\Users\standalone\Desktop\Aiproject2\FULL-BACKUP\Word-level-Arabic-Sign-language\results\LOSO_fold1\classification_report.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Error_Analysis
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_1\seed42\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\seed42_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_1\seed43\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\seed43_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_1\seed44\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\seed44_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_2\seed42\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\seed42_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_2\seed43\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\seed43_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_2\seed44\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\seed44_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_3\seed42\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\seed42_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_3\seed43\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\seed43_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Fold_3\seed44\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\seed44_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\v2_fold1\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\v2_fold1_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\v2_fold1seed44\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\v2_fold1seed44_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\v2_fold1_seed43\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\v2_fold1_seed43_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\v2_fold2\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\v2_fold2_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\v2_fold2_seed43\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\v2_fold2_seed43_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\v2_fold2_seed44\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\v2_fold2_seed44_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\v2_fold3\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\v2_fold3_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\v2_fold3_seed43\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\v2_fold3_seed43_history.csv
+COPIED HISTORY: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\v2_fold3_seed44\history.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\03_Deep_Learning\ST_Transformer\Training_History\v2_fold3_seed44_history.csv
+
+Copied items: 34
+Missing items: 0

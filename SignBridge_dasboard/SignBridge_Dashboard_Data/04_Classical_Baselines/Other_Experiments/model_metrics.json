@@ -1,0 +1,33 @@
+{
+  "num_classes": 502,
+  "chance_level": 0.00199203187250996,
+  "train_sequences_incl_aug": 102842,
+  "test_sequences": 12046,
+  "official_test": {
+    "top1": 0.9418894238751453,
+    "top5": 0.9697825004150755,
+    "macro_f1": 0.9436523077621871,
+    "weighted_f1": 0.9435182681078497
+  },
+  "new_person_lopo": {
+    "top1": 0.568984985518641,
+    "top5": 0.7440678619050347,
+    "per_part_top1": {
+      "1.0": 0.6056163021868787,
+      "2.0": 0.5037350597609562,
+      "3.0": 0.5976035946080879
+    }
+  },
+  "run_info": {
+    "sklearn": "1.9.1",
+    "numpy": "2.4.2",
+    "C": 100,
+    "gamma": 0.002777777777777778,
+    "augmentation": "1 copy, seed=100, rotation +-15deg, stretch +-10%, noise 0.003"
+  },
+  "warnings": [
+    "Official split shares signers between train and test",
+    "only 3 signers in the dataset",
+    "live camera accuracy can be lower and is not measured here"
+  ]
+}

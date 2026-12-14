@@ -1,0 +1,24 @@
+﻿SignBridge Classical Baselines Collection Report
+Generated: 2026-12-12 14:14:10
+Source root: C:\Users\standalone\Desktop\Aiproject2
+Destination: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines
+
+COPIED: C:\Users\standalone\Desktop\Aiproject2\baselines_loso_results.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines\LOSO_Baselines\baselines_loso_results.csv
+NOT FOUND: baselines_loso.py
+COPIED: C:\Users\standalone\Desktop\Aiproject2\ROOT\final_run\svm_metrics.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines\Other_Experiments\svm_metrics.csv
+COPIED: C:\Users\standalone\Desktop\Aiproject2\ROOT\final_run\svm_aug_metrics.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines\Other_Experiments\svm_aug_metrics.csv
+COPIED: C:\Users\standalone\Desktop\Aiproject2\ROOT\final_run\svm_leave_one_part_out.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines\Other_Experiments\svm_leave_one_part_out.csv
+COPIED: C:\Users\standalone\Desktop\Aiproject2\ROOT\final_run\improve_results.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines\Other_Experiments\improve_results.csv
+COPIED: C:\Users\standalone\Desktop\Aiproject2\ROOT\final_run\improve_results_full.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines\Other_Experiments\improve_results_full.csv
+COPIED: C:\Users\standalone\Desktop\Aiproject2\ROOT\final_run\svm_test_classification_report.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines\Other_Experiments\svm_test_classification_report.csv
+COPIED: C:\Users\standalone\Desktop\Aiproject2\ROOT\final_run\svm_test_confusion_matrix.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines\Other_Experiments\svm_test_confusion_matrix.csv
+COPIED: C:\Users\standalone\Desktop\Aiproject2\ROOT\final_run\svm_aug_test_classification_report.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines\Other_Experiments\svm_aug_test_classification_report.csv
+COPIED: C:\Users\standalone\Desktop\Aiproject2\ROOT\final_run\svm_aug_test_confusion_matrix.csv -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines\Other_Experiments\svm_aug_test_confusion_matrix.csv
+COPIED: C:\Users\standalone\Desktop\Aiproject2\AIProject2\models\karsl\model_metrics.json -> C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines\Other_Experiments\model_metrics.json
+CREATED FROM USER-PROVIDED CONSOLE OUTPUT: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines\LOSO_Baselines\baselines_loso_summary_from_console.csv
+Note: This CSV reproduces the nine fold-level values pasted in chat. It is not the original generated experiment output.
+CREATED FROM USER-PROVIDED CONSOLE OUTPUT: C:\Users\standalone\Desktop\SignBridge_Dashboard_Data\04_Classical_Baselines\LOSO_Baselines\baselines_loso_mean_std_from_console.csv
+
+Copied/created items: 13
+Missing source files: 1
+Safety: Copy-Item was used; source files were not moved or deleted.

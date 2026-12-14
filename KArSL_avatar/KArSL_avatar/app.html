@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<title>KArSL Avatar</title>
+<style>
+  body { font-family: sans-serif; text-align: center; direction: rtl; }
+  canvas { background: #111827; border-radius: 8px; max-width: 100%; }
+  iframe { border: 0; width: 640px; max-width: 100%; height: 480px; }
+  button.avatar { background: #cdeccd; }
+  button { margin: 3px; padding: 6px 12px; min-width: 48px; }
+</style>
+<h3 id="title">اختاري إشارة</h3>
+<iframe id="av" src="embed.html"></iframe>
+<canvas id="c" width="640" height="480" hidden></canvas>
+<div id="buttons"></div>
+<script>
+const c = document.getElementById('c'), g = c.getContext('2d');
+const title = document.getElementById('title');
+const av = document.getElementById('av');
+const BODY = [[11,12],[11,13],[13,15],[12,14],[14,16],[11,23],[12,24],[23,24]];
+const HAND = [[0,1],[1,2],[2,3],[3,4],[0,5],[5,6],[6,7],[7,8],[5,9],[9,10],[10,11],[11,12],
+              [9,13],[13,14],[14,15],[15,16],[13,17],[0,17],[17,18],[18,19],[19,20]];
+let map = {}, timer = null, request = 0;
+
+function draw(points, links, color, width) {
+  g.strokeStyle = g.fillStyle = color;
+  g.lineWidth = width;
+  g.lineCap = 'round';
+  for (const [a, b] of links) {
+    if (!points[a] || !points[b]) continue;
+    g.beginPath();
+    g.moveTo(points[a][0] * c.width, points[a][1] * c.height);
+    g.lineTo(points[b][0] * c.width, points[b][1] * c.height);
+    g.stroke();
+  }
+}
+
+function render(frame) {
+  g.clearRect(0, 0, c.width, c.height);
+  const p = frame.pose;
+  if (p.length) {
+    draw(p, BODY, '#60a5fa', 10);
+    const s = Math.abs(p[11][0] - p[12][0]) * c.width;
+    g.fillStyle = '#60a5fa';
+    g.beginPath();
+    g.arc(p[0][0] * c.width, p[0][1] * c.height, s * 0.28, 0, 7);
+    g.fill();
+  }
+  frame.hands.forEach(h => draw(h, HAND, '#fbbf24', 4));
+}
+
+// signId: 1..70
+async function showSign(signId) {
+  const mine = ++request;
+  clearInterval(timer);
+  const item = map[String(signId)];
+  if (item?.sigml) {          // 3D avatar sign
+    const r = await fetch(item.sigml);
+    const sigml = r.ok ? await r.text() : null;
+    if (mine !== request) return;
+    if (sigml) {
+      c.hidden = true; av.hidden = false;
+      title.textContent = item.label + ' (SignID ' + signId + ')';
+      av.contentWindow.postMessage({ type: 'sign', sigml }, '*');
+      return;
+    }
+  }
+  av.hidden = true; c.hidden = false;   // skeleton sign
+  g.clearRect(0, 0, c.width, c.height);
+  const res = await fetch('skeletons/' + String(signId).padStart(4, '0') + '.json');
+  if (mine !== request) return;
+  const label = map[String(signId)]?.label ?? '';
+  if (!res.ok) { title.textContent = label + ' : مفيش ملف للإشارة دي'; return; }
+  const data = await res.json();
+  if (mine !== request) return;
+  title.textContent = label + ' (SignID ' + signId + ')';
+  c.height = c.width * data.height / data.width;
+  let i = 0;
+  render(data.frames[0]);
+  timer = setInterval(() => render(data.frames[i++ % data.frames.length]), 1000 / data.fps);
+}
+
+fetch('label_map.json').then(r => r.json()).then(data => {
+  map = data;
+  for (const [id, item] of Object.entries(map)) {
+    const b = document.createElement('button');
+    b.textContent = item.label;
+    if (item.sigml) b.className = 'avatar';
+    b.onclick = () => showSign(id);
+    document.getElementById('buttons').appendChild(b);
+  }
+});
+// play signs 1..170 in order
+const SECONDS = 4;          // time given to each sign
+let playing = null;
+const playBtn = document.createElement('button');
+playBtn.textContent = '▶ شغّلي من 1 لـ 170';
+document.getElementById('buttons').before(playBtn);
+
+function stopAll() {
+  clearTimeout(playing);
+  playing = null;
+  playBtn.textContent = '▶ شغّلي من 1 لـ 170';
+}
+
+function playFrom(n) {
+  if (n > 170) return stopAll();
+  showSign(n);
+  playing = setTimeout(() => playFrom(n + 1), SECONDS * 1000);
+}
+
+playBtn.onclick = () => {
+  if (playing) return stopAll();
+  playBtn.textContent = '■ وقّفي';
+  playFrom(1);
+};
+</script>

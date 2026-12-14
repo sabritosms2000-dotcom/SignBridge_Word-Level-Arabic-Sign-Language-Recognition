@@ -1,0 +1,11 @@
+﻿SignBridge Dashboard Data - Collection Report
+Generated: 2026-12-12 13:44:34
+
+COPIED FILES (2)
+C:\Users\standalone\Desktop\Aiproject2\AIProject2\models\karsl\model_metrics.json -> 04_Classical_Baselines\Other_Experiments\model_metrics.json
+C:\Users\standalone\Desktop\Aiproject2\final_fold\ensemble_results.csv -> 03_Deep_Learning\ST_Transformer\Ensemble_Results\ensemble_results.csv
+
+MISSING / NOT PROVIDED (1)
+Folder: "C:\Users\standalone\Desktop\Aiproject2\eda"
+
+Important: Missing files are not fabricated. Review README.md and add the remaining Kaggle outputs and verified literature sources.

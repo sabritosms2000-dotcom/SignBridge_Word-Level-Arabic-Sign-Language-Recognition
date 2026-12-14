@@ -1,0 +1,15 @@
+frames recorded: 31 (640x480)
+[mirrored=False | all blocks] agree=0.11  شماعة ( مشجب) 9% | صحفي 9% | تحت 7%
+[mirrored=False | no face] agree=0.22  فوق 9% | تحت 9% | خيانة 7%
+[mirrored=False | no face, no z] agree=0.33  فوق 22% | تحت 8% | صحفي 5%
+[mirrored=False | no face, no z, no vis] agree=0.44  جدار 35% | خيانة 12% | أمام 12%
+[mirrored=False | swap hand slots] agree=0.22  صحفي 7% | صيدلية 7% | شماعة ( مشجب) 6%
+[mirrored=False | swap + no face, z, vis] agree=0.44  وسادة ( مخدة) 24% | جدار 16% | خيانة 6%
+[mirrored=True | all blocks] agree=0.22  خيانة 20% | أمام 11% | الخلفاء الراشدون 6%
+[mirrored=True | no face] agree=0.33  خيانة 28% | أمام 21% | الخلفاء الراشدون 6%
+[mirrored=True | no face, no z] agree=0.22  خيانة 13% | 10000000 6% | الخلفاء الراشدون 6%
+[mirrored=True | no face, no z, no vis] agree=0.44  خيانة 40% | أمام 36% | منشفة 4%
+[mirrored=True | swap hand slots] agree=0.33  خيانة 22% | أمام 8% | الخلفاء الراشدون 4%
+[mirrored=True | swap + no face, z, vis] agree=0.44  أمام 36% | خيانة 28% | سرير 7%
+[APP DEFAULT = what SignBridge will show] جدار 35% | خيانة 12% | أمام 12% | وسادة ( مخدة) 7% | ضغط الدم 4%
+time: 7.9s

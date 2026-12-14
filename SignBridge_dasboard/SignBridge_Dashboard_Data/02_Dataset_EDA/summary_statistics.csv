@@ -1,0 +1,6 @@
+,frames,frames,any hand,any hand,both hands,both hands,pose (6 points),pose (6 points),face (136 points),face (136 points),right-hand slot (21),right-hand slot (21),left-hand slot (21),left-hand slot (21),hand |value|>5,hand |value|>5
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+signer,,,,,,,,,,,,,,,,
+01,41.862,16.928,0.929,0.143,0.363,0.366,1.0,0.004,0.909,0.246,0.51,0.416,0.782,0.248,0.011,0.026
+02,36.438,13.207,0.923,0.155,0.35,0.379,0.998,0.025,0.941,0.212,0.464,0.428,0.809,0.235,0.012,0.03
+03,45.045,15.258,0.962,0.132,0.46,0.388,1.0,0.001,0.934,0.206,0.594,0.412,0.828,0.262,0.009,0.02

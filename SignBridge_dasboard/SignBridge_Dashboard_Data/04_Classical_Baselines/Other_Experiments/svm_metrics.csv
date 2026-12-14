@@ -1,0 +1,2 @@
+test_accuracy,test_macro_f1,test_weighted_f1,train_subsample_accuracy,fit_time_min,predict_time_s_for_test,train_sequences,best_C,best_gamma_mult
+0.940395151917649,0.9422443821336931,0.9421999048861638,0.99325,1.7994228800137837,269.5001938343048,51421,100.0,1.0

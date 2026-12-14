@@ -1,0 +1,4 @@
+﻿"Model","Top1_Mean","Top1_Std","Top5_Mean","Top5_Std","MacroF1_Mean","MacroF1_Std"
+"Linear SVM (alpha tuned per fold)","33.33","7.12","53.06","7.34","30.22","6.47"
+"Random Forest (100 trees)","51.49","6.72","74.99","5.53","48.37","6.28"
+"kNN (k=5, cosine)","43.2","4.99","56.06","5.08","40.29","4.91"
