@@ -1,6 +1,6 @@
 # SignBridge AI
 
-Bidirectional Arabic Sign Language (ArSL / KArSL-502) translation desktop and mobile web application (**CAI3101**).
+Bidirectional Arabic Sign Language (ArSL / KArSL-502) translation desktop application (**CAI3101**).
 
 SignBridge AI translates **Arabic Sign Language → Arabic Text & Speech** using a 9-model Spatial-Temporal Transformer (ST-Transformer) ensemble over MediaPipe landmarks, and **Arabic Speech / Text → Sign Language** using a 3D CWASA signing avatar and a 502-sign video dictionary.
 
@@ -59,7 +59,7 @@ SignBridge AI translates **Arabic Sign Language → Arabic Text & Speech** using
 
 | Path | Description |
 |---|---|
-| `signbridge.py` | Main desktop (`pywebview`) & mobile HTTPS (`ThreadingHTTPServer`) application |
+| `signbridge.py` | Main desktop (`pywebview`) application |
 | `my_model.py` | Landmark extraction, normalization, and 9-model ST-Transformer inference engine |
 | `models/final/` | 9 trained `.pt` checkpoints (`heldout01_1.pt` – `heldout03_3.pt`) |
 | `landmarkers/` | Active MediaPipe `.task` files (`pose_landmarker.task`, `face_landmarker.task`, `hand_landmarker.task`) |
@@ -75,7 +75,6 @@ SignBridge AI translates **Arabic Sign Language → Arabic Text & Speech** using
 | `0300.npz` | Sample KArSL training keypoint archive for class 0300 (`جدار`, 8 sequences) |
 | `last_clip.mp4` / `last_result.txt` | Sample webcam clip (`31` frames, `640x480`) and saved `webcam_test.py` output |
 | `integration_inventory.txt` | Prior workspace file inventory snapshot |
-| `mobile_code.txt` / `mobile_*.crt` / `mobile_*.key` | Auto-generated `--mobile` access token and self-signed HTTPS TLS cert/key |
 | `webcam_test.py` | OpenCV webcam recording & 12-variant diagnostic runner |
 | `check_npz_normalization.py` | Verifies `.npz` keypoint origin/scale normalization against `my_model.py` |
 | `compare_with_frames.py` | Compares extracted video/frame keypoints against `.npz` reference sequences |
@@ -119,11 +118,6 @@ Tested environment: **Windows 11**, **Python 3.14.3** (`.venv`).
 .venv\Scripts\python.exe signbridge.py
 ```
 
-### Mobile Mode (Phone on the same Wi-Fi)
-```powershell
-.venv\Scripts\python.exe signbridge.py --mobile
-```
-Open the `https://<local-ip>:8443/?k=<code>` URL printed in the terminal on your phone and accept the self-signed certificate prompt.
 
 ### Windows Batch Launcher (`run_signbridge.bat`)
 ```bat
