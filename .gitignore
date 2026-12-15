@@ -10,28 +10,9 @@ env/
 .vscode/
 .idea/
 
-# Dataset and temporary files
-datasets/
-dataset/
-data/
-*.mp4
-*.avi
-*.cache
 
-# Training outputs
-runs/
-logs/
-tensorboard/
-wandb/
-checkpoints/
-*.pth
-*.pt
 
 # Environment secrets
 .env
 .env.*
 !.env.example
-
-# OS
-.DS_Store
-Thumbs.db
